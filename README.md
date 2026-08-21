@@ -69,29 +69,13 @@ without refreshing the complete webpage.
 
 ## Setup
 
-### 1. Clone the repository
-
-```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd "16. AI Assistant"
-```
-
-### 2. Create a virtual environment (recommended)
-
-Windows:
-
-```powershell
-python -m venv venv
-venv\Scripts\activate
-```
-
-### 3. Install dependencies
+### 1. Install dependencies
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-### 4. Create the `.env` file
+### 2. Create the `.env` file
 
 Create a file named:
 
@@ -99,15 +83,15 @@ Create a file named:
 .env
 ```
 
-Add your Groq API key:
+Add your LLM API key:
 
 ```env
 Groq_API=your_groq_api_key_here
 ```
 
-**Never upload `.env` to GitHub.** It is already included in `.gitignore`.
+**`.env` is included in `.gitignore`.
 
-### 5. Run the application
+### 3. Run the application
 
 ```powershell
 python main.py
@@ -131,20 +115,6 @@ client = OpenAI(
 ```
 
 The model can be configured in the Flask backend.
-
-## Important Security Note
-
-Do not hard-code your API key in Python, JavaScript, HTML, or any file that will be pushed to GitHub.
-
-Use `.env`:
-
-```env
-Groq_API=your_api_key
-```
-
-and load it through `python-dotenv`.
-
-If an API key is accidentally pushed to a public repository, revoke/rotate it immediately.
 
 ## Future Development
 
@@ -207,7 +177,3 @@ This project is also intended as a practical project for learning how different 
 - API integration
 - AI application development
 - Future database integration
-
-## License
-
-This project is intended for educational and personal development purposes.
