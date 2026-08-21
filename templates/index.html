@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1 class="main_heading"> AI Personal Assistant </h1>
+    <div class="container">
+
+        <!-- Form1: Ask Anything -->
+         <h2> Ask Anything </h2>
+         <form id="askForm">
+            <input type="text" name="query" placeholder="Ask your query..." required>
+            <div class="button-row">
+                <button type="submit">Ask</button>
+                <button type="button" id="refreshBtn">Refresh</button>
+            </div>
+         </form>
+         <p id="ask loading" style="display: none;"> Processing...</p>
+         <p id="answer"></p>
+
+         <br>
+         <br>
+
+         <!-- Form2: Summerization -->
+         <h2> Summarize </h2>
+         <form id="summaryForm">
+            <textarea type="text" name="email" placeholder="Paste your email..." required></textarea>
+            <div class="button-row">
+                <button type="submit">Summarize</button>
+                <button type="button" id="summaryRefreshBtn">Refresh</button>
+            </div>
+         </form>
+         <p id="summary loading" style="display: none;"> Processing...</p>
+         <p id="summary"></p>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
